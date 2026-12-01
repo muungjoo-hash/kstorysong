@@ -67,6 +67,9 @@ if((m=l.match(/^(\d+)\.\s+(.*)$/))){if(list!=='ol'){if(list)out.push('</'+list+'
 if((m=l.match(/^[-•]\s+(.*)$/))){if(list!=='ul'){if(list)out.push('</'+list+'>');out.push('<ul>');list='ul'}out.push('<li>'+inl(m[1])+'</li>');continue}
 if(list){out.push('</'+list+'>');list=null}out.push('<p>'+inl(l)+'</p>')}
 if(list)out.push('</'+list+'>');return out.join('')};
+const LT2={ko:{listen:'▶ 듣기',cc:'자막(CC): 한국어, English, Tiếng Việt. 플레이어의 자막 메뉴에서 고르세요.',abmore:'4화 이후는 순차적으로 공개됩니다.',lec:'노래 강의',lecs:'노래 강의 영상',lsoon:'준비 중',abt:'오디오북',read:'소설 읽기'},
+en:{listen:'▶ Listen',cc:'Subtitles (CC): 한국어, English, Tiếng Việt. Choose in the player’s subtitle menu.',abmore:'Later episodes will be released in order.',lec:'Song lesson',lecs:'Song lesson videos',lsoon:'Coming soon',abt:'Audiobook',read:'Read the novel'},
+vn:{listen:'▶ Nghe',cc:'Phụ đề (CC): 한국어, English, Tiếng Việt. Chọn trong menu phụ đề của trình phát.',abmore:'Các chương sau sẽ lần lượt được đăng.',lec:'Bài giảng bài hát',lecs:'Video bài giảng bài hát',lsoon:'Sắp ra mắt',abt:'Sách nói',read:'Đọc tiểu thuyết'}};
 let LTAB=0;
 async function lightPage(s){const D=await J('data/light.json');const x=LT[L];
 const lab=i=>i.kind==='ep'?String(i.no).padStart(2,'0'):x.int;
@@ -75,6 +78,8 @@ const draw=()=>{let h='<div class="crumb"><a href="#/">'+t('home')+'</a> / '+esc
 h+='<div class="tabs">'+x.tabs.map((n,i)=>'<button class="tab '+(i===LTAB?'on':'')+'" data-lt="'+i+'" style="--c:'+s.color+'">'+esc(n)+'</button>').join('')+'</div>';
 if(LTAB===0){h+='<p class="mut">'+esc(x.intro)+'</p><p class="lnote">'+esc(x.note)+'</p>';
 for(const p of D.parts)h+='<div class="dept">'+esc(T(p.title))+'</div><div class="ltoc">'+D.items.filter(i=>i.part===p.id).map(row).join('')+'</div>'}
+else if(LTAB===1){const y=LT2[L];const A=D.items.filter(i=>i.ab);h+='<p class="mut">'+esc(y.cc)+'</p><div class="grid" style="margin-top:12px">'+A.map(i=>'<a class="card ep" style="--c:'+s.color+'" href="#/a/'+i.id+'"><span class="no">'+lab(i)+'</span><h4>'+esc(L==='vn'?i.vi:i.ko)+'</h4><div class="sub">'+esc(L==='vn'?i.ko:i.vi)+'</div><div class="chips"><span class="chip on">'+y.listen+'</span></div></a>').join('')+'</div><p class="mut" style="margin-top:14px">'+esc(y.abmore)+'</p>'}
+else if(LTAB===2){const y=LT2[L];h+='<div class="grid" style="margin-top:16px">'+D.ost.map(o=>'<div class="card ep" style="--c:'+s.color+'"><span class="no">♪ '+String(o.no).padStart(2,'0')+'</span><h4>'+esc(o.ko)+'</h4><div class="sub">'+esc(L==='vn'?o.vn:o.en)+'</div><div class="chips">'+(o.lec?'<a class="chip on" href="#/l/'+o.no+'/en">▶ English</a><a class="chip on" href="#/l/'+o.no+'/vn">▶ Tiếng Việt</a>':'<span class="chip">'+y.lsoon+'</span>')+'</div></div>').join('')+'</div>'}
 else if(LTAB===3){h+='<div class="grid" style="margin-top:16px">'+D.ost.map(o=>'<div class="card ep" style="--c:'+s.color+'"><span class="no">♪ '+String(o.no).padStart(2,'0')+'</span><h4>'+esc(o.ko)+'</h4><div class="sub">'+esc(L==='vn'?o.vn:o.en)+'</div><div class="chips"><a class="chip on" href="#/o/'+o.no+'/en">▶ English</a><a class="chip on" href="#/o/'+o.no+'/vn">▶ Tiếng Việt</a></div></div>').join('')+'</div>'}
 else h+='<div class="empty">'+esc(x.soon)+'</div>';
 app.innerHTML=h;app.querySelectorAll('[data-lt]').forEach(b=>b.onclick=()=>{LTAB=+b.dataset.lt;draw()})};draw()}
@@ -89,13 +94,24 @@ h+='<p class="lnote">'+esc(x.note)+'</p>'+md(R.b)+'</div>';
 const nl=R.n.split('\n');const fi=nl.findIndex(q=>/^\*\*Chú thích\*\*/.test(q.trim()));let fn='';if(fi>=0){let e=nl.length;for(let q=fi+1;q<nl.length;q++){if(/^\*\*/.test(nl[q].trim())){e=q;break}}fn=nl.slice(fi+1,e).join('\n').trim()}
 if(fn)h+='<details class="rnotes"><summary>'+esc(x.notes)+'</summary>'+md(fn)+'</details>';
 h+='<div class="nav2">'+(pv?'<a class="btn ghost small" href="#/n/'+pv.id+'">← '+x.prev+'</a>':'<span></span>')+'<a class="btn ghost small" href="#/s/light">'+x.toc+'</a>'+(nx?'<a class="btn small" href="#/n/'+nx.id+'">'+x.next+' →</a>':'<span></span>')+'</div>';
-app.innerHTML=h;app.querySelectorAll('[data-fs]').forEach(b=>b.onclick=()=>{const v=Math.max(14,Math.min(28,(+(localStorage.kssFs||18))+2*(+b.dataset.fs)));localStorage.kssFs=v;app.querySelector('.read').style.setProperty('--rfs',v+'px')});
+LTAB=0;app.innerHTML=h;app.querySelectorAll('[data-fs]').forEach(b=>b.onclick=()=>{const v=Math.max(14,Math.min(28,(+(localStorage.kssFs||18))+2*(+b.dataset.fs)));localStorage.kssFs=v;app.querySelector('.read').style.setProperty('--rfs',v+'px')});
 const box=document.createElement('div');app.append(box);comments(box,'light/'+id)}
 async function ostPage(n,lg){const D=await J('data/light.json');const k=D.ost.findIndex(o=>String(o.no)===n);if(k<0)return home();const o=D.ost[k];lg=lg==='vn'?'vn':'en';const S=await J('data/series.json');const s=S.series.find(q=>q.id==='light');
 let h='<div class="crumb"><a href="#/">'+t('home')+'</a> / <a href="#/s/light">'+esc(T(s.title))+'</a> / OST '+String(o.no).padStart(2,'0')+'</div><h1 style="margin:0">♪ '+String(o.no).padStart(2,'0')+' '+esc(o.ko)+'</h1><p class="mut">'+esc(lg==='vn'?o.vn:o.en)+'</p>';
 h+='<div class="tabs"><a class="tab '+(lg==='en'?'on':'')+'" style="--c:'+s.color+'" href="#/o/'+o.no+'/en">English</a><a class="tab '+(lg==='vn'?'on':'')+'" style="--c:'+s.color+'" href="#/o/'+o.no+'/vn">Tiếng Việt</a></div>'+embed(o.yt[lg]);
 const pv=D.ost[k-1],nx=D.ost[k+1];h+='<div class="nav2" style="max-width:none">'+(pv?'<a class="btn ghost small" href="#/o/'+pv.no+'/'+lg+'">← '+LT[L].prev+'</a>':'<span></span>')+'<a class="btn ghost small" href="#/s/light" onclick="">'+LT[L].toc+'</a>'+(nx?'<a class="btn small" href="#/o/'+nx.no+'/'+lg+'">'+LT[L].next+' →</a>':'<span></span>')+'</div>';
-app.innerHTML=h}
+LTAB=3;app.innerHTML=h}
+async function audioPage(id){const D=await J('data/light.json');const A=D.items.filter(i=>i.ab);const k=A.findIndex(i=>i.id===id);if(k<0)return home();const it=A[k];const S=await J('data/series.json');const s=S.series.find(q=>q.id==='light');const x=LT[L],y=LT2[L];
+const pad=String(it.no).padStart(2,'0');
+let h='<div class="crumb"><a href="#/">'+t('home')+'</a> / <a href="#/s/light">'+esc(T(s.title))+'</a> / '+y.abt+' '+pad+'</div><h1 style="margin:0">🎧 '+pad+'. '+esc(it.ko)+'</h1><p class="mut">'+esc(it.vi)+'</p>'+embed(it.ab);
+h+='<p class="lnote">'+esc(y.cc)+'</p><div class="row">'+(it.brunch?'<a class="btn ghost small" target="_blank" rel="noopener" href="'+it.brunch+'">'+x.kr+'</a>':'')+'<a class="btn ghost small" href="#/n/'+it.id+'">'+x.vi+'</a></div>';
+const pv=A[k-1],nx=A[k+1];h+='<div class="nav2" style="max-width:none">'+(pv?'<a class="btn ghost small" href="#/a/'+pv.id+'">← '+x.prev+'</a>':'<span></span>')+'<a class="btn ghost small" href="#/s/light" onclick="">'+x.toc+'</a>'+(nx?'<a class="btn small" href="#/a/'+nx.id+'">'+x.next+' →</a>':'<span></span>')+'</div>';
+app.innerHTML=h;LTAB=1;const box=document.createElement('div');app.append(box);comments(box,'light/ab/'+id)}
+async function lecPage(n,lg){const D=await J('data/light.json');const o=D.ost.find(q=>String(q.no)===n&&q.lec);if(!o)return home();lg=lg==='vn'?'vn':'en';const S=await J('data/series.json');const s=S.series.find(q=>q.id==='light');const y=LT2[L];const pad=String(o.no).padStart(2,'0');
+let h='<div class="crumb"><a href="#/">'+t('home')+'</a> / <a href="#/s/light">'+esc(T(s.title))+'</a> / '+y.lec+' '+pad+'</div><h1 style="margin:0">♪ '+pad+' '+esc(o.ko)+' · '+y.lec+'</h1><p class="mut">'+esc(lg==='vn'?o.vn:o.en)+'</p>';
+h+='<div class="tabs"><a class="tab '+(lg==='en'?'on':'')+'" style="--c:'+s.color+'" href="#/l/'+o.no+'/en">English</a><a class="tab '+(lg==='vn'?'on':'')+'" style="--c:'+s.color+'" href="#/l/'+o.no+'/vn">Tiếng Việt</a></div>'+embed(o.lec[lg]);
+h+='<p class="lnote">'+esc(y.cc)+'</p><div class="row"><a class="btn ghost small" href="#/o/'+o.no+'/'+lg+'">♪ OST</a><a class="btn ghost small" href="#/s/light">'+LT[L].toc+'</a></div>';
+app.innerHTML=h;LTAB=2}
 async function seriesPage(sid){const S=await J('data/series.json');const s=S.series.find(x=>x.id===sid);if(!s)return home();if(sid==='light')return lightPage(s);
 let h='<div class="crumb"><a href="#/">'+t('home')+'</a> / '+esc(T(s.title))+'</div><h1 style="margin:0">'+esc(T(s.title))+'</h1><p class="mut">'+esc(T(s.desc))+'</p>';
 if(!s.file){app.innerHTML=h+'<div class="empty">'+t('soon')+'</div>';return}
@@ -143,7 +159,7 @@ const close=()=>{ls.kssSubUntil=Date.now()+30*864e5;d.remove();window.__ghintRef
 const fill=()=>{const m=M[L]||M.en;d.innerHTML='<span>'+m[0]+'</span><a class="btn small ytbtn" target="_blank" rel="noopener" href="https://www.youtube.com/@alexjoo8303?sub_confirmation=1">'+m[1]+'</a><button class="gx" aria-label="close">'+m[2]+'</button>';d.querySelector('a').onclick=()=>{ls.kssSubDone='1';d.remove();window.__ghintRefresh=null};d.querySelector('.gx').onclick=close};
 fill();window.__ghintRefresh=fill})();
 async function route(){const h=location.hash.replace(/^#\/?/,'').split('/');window.__refresh=null;
-try{if(!h[0])await home();else if(h[0]==='s')await seriesPage(h[1]);else if(h[0]==='e')await epPage(h[1],h[2]);else if(h[0]==='v')await videoPage(h[1]);else if(h[0]==='n')await novelPage(h[1]);else if(h[0]==='o')await ostPage(h[1],h[2]);else if(h[0]==='library')await library();else if(h[0]==='board')await board();else if(h[0]==='guide')await guide();else await home()}catch(err){app.innerHTML='<div class="empty">Error: '+esc(err.message)+'</div>'}
+try{if(!h[0])await home();else if(h[0]==='s')await seriesPage(h[1]);else if(h[0]==='e')await epPage(h[1],h[2]);else if(h[0]==='v')await videoPage(h[1]);else if(h[0]==='n')await novelPage(h[1]);else if(h[0]==='o')await ostPage(h[1],h[2]);else if(h[0]==='a')await audioPage(h[1]);else if(h[0]==='l')await lecPage(h[1],h[2]);else if(h[0]==='library')await library();else if(h[0]==='board')await board();else if(h[0]==='guide')await guide();else await home()}catch(err){app.innerHTML='<div class="empty">Error: '+esc(err.message)+'</div>'}
 window.scrollTo(0,0)}
 $('#lang').value=L;$('#lang').onchange=e=>{L=e.target.value;localStorage.kssLang=L;if(window.__ghintRefresh)window.__ghintRefresh();if(L!=='ko'){CL=L;localStorage.kssCL=L}document.documentElement.lang=L==='vn'?'vi':L;route()};
 $('#theme').onclick=()=>{const d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;localStorage.kssTheme=d};
