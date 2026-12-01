@@ -2,7 +2,7 @@
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>K-Story Song · 이야기와 노래로 배우는 한국어</title>
 <meta name="description" content="Learn Korean through stories and songs. 한글, 공장한국어, 다시 봄.">
-<link rel="stylesheet" href="assets/style.css?v=20261201d"><style>
+<link rel="stylesheet" href="assets/style.css?v=20261201e"><style>
 #jukebox-preview ol li {font-size:14px;line-height:1.45;display:flex;align-items:center;gap:5px;}
 #jukebox-preview ol li > span {min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 #jukebox-preview ol li > button.btn {flex:none;font-size:12px;line-height:1.2;padding:3px 7px;min-height:25px;white-space:nowrap;}
@@ -15,7 +15,7 @@
 <button id="theme" aria-label="theme">◐</button><button id="login" class="btn small">Google 로그인</button></div></header>
 <main id="app"></main>
 <footer><p>© K-Story Song · <a href="https://www.youtube.com/@alexjoo8303" target="_blank" rel="noopener">YouTube @alexjoo8303</a></p></footer>
-<script src="assets/data.js?v=20261201d"></script><script src="assets/config.js"></script><script src="assets/app.js?v=20261201d"></script><script>
+<script src="assets/data.js?v=20261201e"></script><script src="assets/config.js"></script><script src="assets/app.js?v=20261201e"></script><script>
 (()=>{
 const app=document.querySelector('#app'), dialog=document.createElement('dialog');
 dialog.id='jukebox-preview'; dialog.style.cssText='width:min(760px,95vw);max-height:90vh;overflow:auto;border:1px solid #d8dfd5;border-radius:20px;padding:22px;background:#fffdf7;color:#263d32';
@@ -24,6 +24,7 @@ const data=window.KSS_DATA||{};
 const sources=[['공장 한국어','factory','episodes','song'],['다시, 봄 OST','dasibom','songs','ost']];
 const groups=sources.map(([label,file,list,key])=>({label,tracks:(data[`data/${file}.json`]?.[list]||[]).flatMap(x=>['en','vn'].flatMap(lang=>{const id=x.youtube?.[key]?.[lang];return /^[\w-]{11}$/.test(id||'')?[{id,lang,label,title:x.title?.[lang]||x.title?.ko||String(x.no)}]:[]}))}));
 const catalog=groups.flatMap(g=>g.tracks);
+fetch('data/light.json').then(r=>r.json()).then(d=>{const tr=(d.ost||[]).flatMap(o=>['en','vn'].flatMap(l=>o.yt&&o.yt[l]?[{id:o.yt[l],lang:l,label:'빛이 머물던 자리 OST',title:String(o.no).padStart(2,'0')+' '+(o[l]||o.ko)}]:[]));groups.push({label:'빛이 머물던 자리 OST',tracks:tr});catalog.push(...tr);if(typeof dialog!=='undefined'&&dialog.open)render()}).catch(()=>{});
 let saved=[];try{saved=JSON.parse(localStorage.getItem('kss-jukebox-preview')||'[]');if(!Array.isArray(saved))saved=[]}catch{}
 let group=0, lang='en', queue=[], at=0, player=null, view='catalog', playing=false;
 const labels=()=>({ko:['노래 듣기','전체 듣기','내 재생목록','지금 듣기','닫기'],en:['Song Play','Play all','My playlist','Play now','Close'],vn:['Nghe nhạc','Phát tất cả','Danh sách của tôi','Phát ngay','Đóng']}[document.querySelector('#lang')?.value]||['노래 듣기','전체 듣기','내 재생목록','지금 듣기','닫기']);
