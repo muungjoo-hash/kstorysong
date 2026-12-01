@@ -39,7 +39,7 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;colo
 
 .hero2 h1,.hero h1{word-break:keep-all}
 
-.whero{position:relative;margin:-24px calc(50% - 50vw) 0;min-height:min(78vh,680px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;
+.whero{position:relative;margin:-24px calc(50% - 50vw + var(--sbw,0px)/2) 0;min-height:min(78vh,680px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;
 background:linear-gradient(90deg,rgba(14,22,16,.88) 0%,rgba(14,22,16,.55) 38%,rgba(14,22,16,.05) 70%),linear-gradient(0deg,rgba(14,22,16,.75),transparent 40%),url(hero_wide.jpg) center 30%/cover #16201a}
 .whero-in{max-width:1120px;width:100%;margin:0 auto;padding:60px 22px 18px}
 .whero h1{font-family:"Noto Serif KR","Nanum Myeongjo",Georgia,serif;font-size:clamp(34px,5.4vw,64px);line-height:1.12;margin:10px 0 14px;max-width:640px;word-break:keep-all;letter-spacing:-.02em;text-shadow:0 2px 20px rgba(0,0,0,.4)}

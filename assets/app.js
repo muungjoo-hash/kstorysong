@@ -164,7 +164,7 @@ window.scrollTo(0,0)}
 $('#lang').value=L;$('#lang').onchange=e=>{L=e.target.value;localStorage.kssLang=L;if(window.__ghintRefresh)window.__ghintRefresh();if(L!=='ko'){CL=L;localStorage.kssCL=L}document.documentElement.lang=L==='vn'?'vi':L;route()};
 $('#theme').onclick=()=>{const d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;localStorage.kssTheme=d};
 document.documentElement.dataset.theme=localStorage.kssTheme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
-addEventListener('hashchange',route);route();
+const setSbw=()=>document.documentElement.style.setProperty('--sbw',Math.max(0,innerWidth-document.documentElement.clientWidth)+'px');setSbw();addEventListener('resize',setSbw);addEventListener('hashchange',()=>setTimeout(setSbw,50));addEventListener('hashchange',route);route();setSbw();
 async function visitCount(){if(!window.KSS_FIREBASE)return;try{await initFB();const db=fb.db,inc=firebase.firestore.FieldValue.increment(1);const d='d'+new Date().toISOString().slice(0,10).replace(/-/g,'');
 if(!sessionStorage.kssVisit){sessionStorage.kssVisit='1';await Promise.all([db.doc('stats/total').set({n:inc},{merge:true}),db.doc('stats/'+d).set({n:inc},{merge:true})]).catch(()=>{})}
 const [a,b]=await Promise.all([db.doc('stats/total').get(),db.doc('stats/'+d).get()]);const tot=a.exists?a.data().n:0,td=b.exists?b.data().n:0;
