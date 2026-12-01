@@ -165,4 +165,10 @@ $('#lang').value=L;$('#lang').onchange=e=>{L=e.target.value;localStorage.kssLang
 $('#theme').onclick=()=>{const d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;localStorage.kssTheme=d};
 document.documentElement.dataset.theme=localStorage.kssTheme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
 addEventListener('hashchange',route);route();
+async function visitCount(){if(!window.KSS_FIREBASE)return;try{await initFB();const db=fb.db,inc=firebase.firestore.FieldValue.increment(1);const d='d'+new Date().toISOString().slice(0,10).replace(/-/g,'');
+if(!sessionStorage.kssVisit){sessionStorage.kssVisit='1';await Promise.all([db.doc('stats/total').set({n:inc},{merge:true}),db.doc('stats/'+d).set({n:inc},{merge:true})]).catch(()=>{})}
+const [a,b]=await Promise.all([db.doc('stats/total').get(),db.doc('stats/'+d).get()]);const tot=a.exists?a.data().n:0,td=b.exists?b.data().n:0;
+const f=document.querySelector('footer p');if(!f)return;let s=document.getElementById('kssvc');if(!s){s=document.createElement('span');s.id='kssvc';f.append(s)}
+const r=()=>{const n=x=>Number(x).toLocaleString();s.textContent=' · '+({ko:'오늘 방문 '+n(td)+' · 전체 '+n(tot),en:'Today '+n(td)+' · Total '+n(tot)+' visits',vn:'Hôm nay '+n(td)+' · Tổng '+n(tot)+' lượt truy cập'}[L]||'')};r();$('#lang').addEventListener('change',r)}catch(e){}}
+visitCount();
 })();
