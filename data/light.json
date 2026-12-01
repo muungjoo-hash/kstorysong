@@ -34,7 +34,8 @@
    "ko": "낯선 골목의 오후, 그리고 첫 인사",
    "vi": "Buổi chiều nơi con ngõ lạ, và lời chào đầu tiên",
    "brunch": "https://brunch.co.kr/@50e57be9c087433/4",
-   "ab": "p9YbSmQy3vg"
+   "ab": "p9YbSmQy3vg",
+   "en": "An Afternoon in an Unfamiliar Alley, and the First Greeting"
   },
   {
    "id": "02",
@@ -44,7 +45,8 @@
    "ko": "시장 어귀에서 배운 첫 문장",
    "vi": "Câu văn đầu tiên học được nơi đầu chợ",
    "brunch": "https://brunch.co.kr/@50e57be9c087433/5",
-   "ab": "lFvd8cyNu6I"
+   "ab": "lFvd8cyNu6I",
+   "en": "The First Sentence Learned at the Market Entrance"
   },
   {
    "id": "03",
@@ -54,7 +56,8 @@
    "ko": "버스를 놓친 저녁, 나란히 걸은 길",
    "vi": "Buổi chiều muộn lỡ chuyến xe buýt, con đường bước song song",
    "brunch": "https://brunch.co.kr/@50e57be9c087433/6",
-   "ab": "tZHnHpemT-A"
+   "ab": "tZHnHpemT-A",
+   "en": "An Evening After Missing the Bus, a Road Walked Side by Side"
   },
   {
    "id": "04",
@@ -63,7 +66,8 @@
    "part": 1,
    "ko": "작은 수첩에 적힌 서툰 글씨들",
    "vi": "Những nét chữ vụng về trong cuốn sổ tay nhỏ",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/7"
+   "brunch": "https://brunch.co.kr/@50e57be9c087433/7",
+   "en": "Clumsy Handwriting in a Small Notebook"
   },
   {
    "id": "05",
@@ -72,7 +76,8 @@
    "part": 1,
    "ko": "성조와 발음, 천천히 다시",
    "vi": "Thanh điệu và phát âm, chậm rãi làm lại",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/8"
+   "brunch": "https://brunch.co.kr/@50e57be9c087433/8",
+   "en": "Tones and Pronunciation, Slowly Once Again"
   },
   {
    "id": "06",
@@ -81,7 +86,8 @@
    "part": 1,
    "ko": "양철 지붕을 두드리는 열대 소나기",
    "vi": "Cơn mưa rào nhiệt đới gõ nhịp trên mái tôn",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/9"
+   "brunch": "https://brunch.co.kr/@50e57be9c087433/9",
+   "en": "Tropical Downpour Beating on the Tin Roof"
   },
   {
    "id": "07",
@@ -90,7 +96,8 @@
    "part": 1,
    "ko": "연유 커피가 녹아내리는 시간",
    "vi": "Khoảng thời gian cà phê sữa tan chảy",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/10"
+   "brunch": "https://brunch.co.kr/@50e57be9c087433/10",
+   "en": "The Time Condensed Milk Dissolves into Coffee"
   },
   {
    "id": "08",
@@ -99,7 +106,8 @@
    "part": 1,
    "ko": "겨울의 호숫가, 그리고 마지막 토요일",
    "vi": "Bờ hồ mùa đông, và ngày thứ Bảy cuối cùng",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/11"
+   "brunch": "https://brunch.co.kr/@50e57be9c087433/11",
+   "en": "The Winter Lakeside, and the Final Saturday"
   },
   {
    "id": "m1",
@@ -108,7 +116,8 @@
    "part": 1,
    "ko": "같은 날, 삼 분",
    "vi": "Cùng ngày hôm ấy, ba phút",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/12"
+   "brunch": "https://brunch.co.kr/@50e57be9c087433/12",
+   "en": "Three Minutes on That Same Day"
   },
   {
    "id": "09",
@@ -117,7 +126,8 @@
    "part": 2,
    "ko": "도쿄의 늦가을, 도서관 계단에서",
    "vi": "Cuối thu Tokyo, trên bậc thềm thư viện",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/13"
+   "brunch": "https://brunch.co.kr/@50e57be9c087433/13",
+   "en": "Late Autumn in Tokyo, on the Library Steps"
   },
   {
    "id": "10",
@@ -126,7 +136,8 @@
    "part": 2,
    "ko": "“정말 너야?” 멈춰 선 발걸음",
    "vi": "“Đúng là em rồi sao?” Bước chân dừng lại",
-   "brunch": null
+   "brunch": null,
+   "en": "“Is It Really You?” Feet Frozen in Place"
   },
   {
    "id": "11",
@@ -135,7 +146,8 @@
    "part": 2,
    "ko": "쌀쌀한 밤, 따뜻한 국물 앞에서",
    "vi": "Đêm se lạnh, trước bát canh nóng hổi",
-   "brunch": null
+   "brunch": null,
+   "en": "A Chilly Night, Before Steaming Broth"
   },
   {
    "id": "12",
@@ -144,7 +156,8 @@
    "part": 2,
    "ko": "‘Ánh ơi’, 그리고 빠진 호칭",
    "vi": "‘Ánh ơi’, và tiếng gọi thiếu vắng danh xưng",
-   "brunch": null
+   "brunch": null,
+   "en": "‘Ánh ơi’, and the Missing Honorific"
   },
   {
    "id": "13",
@@ -153,7 +166,8 @@
    "part": 2,
    "ko": "책방과 산책길, 길어진 대화",
    "vi": "Hiệu sách cũ và con đường dạo bộ, những câu chuyện dài thêm",
-   "brunch": null
+   "brunch": null,
+   "en": "Secondhand Bookstores and Riverside Walks, Lengthening Conversations"
   },
   {
    "id": "14",
@@ -162,7 +176,8 @@
    "part": 2,
    "ko": "닿을 듯 말 듯한 거리",
    "vi": "Khoảng cách dường như chạm tới, mà chẳng thể chạm vào",
-   "brunch": null
+   "brunch": null,
+   "en": "A Distance Almost Touched, Yet Never Reached"
   },
   {
    "id": "15",
@@ -171,7 +186,8 @@
    "part": 2,
    "ko": "“나, 아마 오래 못 있을 것 같아”",
    "vi": "“Chị, có lẽ không ở lại đây được lâu nữa”",
-   "brunch": null
+   "brunch": null,
+   "en": "“I Don’t Think I Can Stay Much Longer”"
   },
   {
    "id": "16",
@@ -180,7 +196,8 @@
    "part": 2,
    "ko": "개찰구 앞, 말하지 못한 문장들",
    "vi": "Trước cửa soát vé, những câu từ chưa kịp thốt ra",
-   "brunch": null
+   "brunch": null,
+   "en": "Before the Ticket Gate, Sentences Left Unsaid"
   },
   {
    "id": "m2",
@@ -189,7 +206,8 @@
    "part": 2,
    "ko": "같은 날, 한 줄",
    "vi": "Cùng một ngày, một dòng tin nhắn",
-   "brunch": null
+   "brunch": null,
+   "en": "The Same Day, A Single Line"
   },
   {
    "id": "17",
@@ -198,7 +216,8 @@
    "part": 3,
    "ko": "마흔둘, 스물네 해 만의 도시",
    "vi": "Tuổi bốn mươi hai, thành phố sau hai mươi tư năm",
-   "brunch": null
+   "brunch": null,
+   "en": "Forty-Two, a City After Twenty-Four Years"
   },
   {
    "id": "18",
@@ -207,7 +226,8 @@
    "part": 3,
    "ko": "호숫가의 아침, 시장과 처마",
    "vi": "Buổi sáng bên hồ, khu chợ và mái hiên",
-   "brunch": null
+   "brunch": null,
+   "en": "Morning by the Lake, Market and Eaves"
   },
   {
    "id": "19",
@@ -216,7 +236,8 @@
    "part": 3,
    "ko": "노란 벽 대신 들어선 유리 카페",
    "vi": "Quán cà phê kính mọc lên thay bức tường vàng",
-   "brunch": null
+   "brunch": null,
+   "en": "A Glass Cafe in Place of the Yellow Wall"
   },
   {
    "id": "20",
@@ -225,7 +246,8 @@
    "part": 3,
    "ko": "유리창 너머, 이 초",
    "vi": "Hai giây qua ô cửa kính",
-   "brunch": null
+   "brunch": null,
+   "en": "Through the Glass, Two Seconds"
   },
   {
    "id": "21",
@@ -234,7 +256,8 @@
    "part": 3,
    "ko": "부르지 않은 이름, 쓰다 지운 문장",
    "vi": "Cái tên không gọi, câu từ viết rồi lại xóa",
-   "brunch": null
+   "brunch": null,
+   "en": "An Unspoken Name, a Deleted Sentence"
   },
   {
    "id": "22",
@@ -243,7 +266,8 @@
    "part": 3,
    "ko": "소나기, 길 잃은 아이, 그리고 한 사람의 이름",
    "vi": "Cơn mưa rào, đứa trẻ lạc đường, và cái tên của một người",
-   "brunch": null
+   "brunch": null,
+   "en": "Sudden Shower, a Lost Child, and One Person's Name"
   },
   {
    "id": "23",
@@ -252,7 +276,8 @@
    "part": 3,
    "ko": "수첩 속 쪽지",
    "vi": "Mẩu giấy trong cuốn sổ tay",
-   "brunch": null
+   "brunch": null,
+   "en": "The Note Inside the Notebook"
   },
   {
    "id": "24",
@@ -261,7 +286,8 @@
    "part": 3,
    "ko": "빛이 머물던 자리",
    "vi": "Nơi ánh sáng lưu lại",
-   "brunch": null
+   "brunch": null,
+   "en": "Where the Light Lingered"
   },
   {
    "id": "m3",
@@ -270,7 +296,8 @@
    "part": 3,
    "ko": "일요일 밤 (22화의 밤)",
    "vi": "Đêm Chủ nhật (Đêm của Chương 22)",
-   "brunch": null
+   "brunch": null,
+   "en": "Sunday Night (The Night of Chapter 22)"
   }
  ],
  "ost": [

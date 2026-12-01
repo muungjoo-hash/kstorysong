@@ -78,3 +78,5 @@ background:linear-gradient(90deg,rgba(14,22,16,.88) 0%,rgba(14,22,16,.55) 38%,rg
 .nav2{max-width:720px;margin-left:auto;margin-right:auto}
 
 .ghint .ytbtn{background:#ff0033;color:#fff;border:0}.ghint .ytbtn:hover{background:#d4002b}
+
+.rtools .tab.on{background:#f59e0b;color:#fff;border-color:transparent}
