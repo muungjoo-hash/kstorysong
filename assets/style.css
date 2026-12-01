@@ -76,3 +76,5 @@ background:linear-gradient(90deg,rgba(14,22,16,.88) 0%,rgba(14,22,16,.55) 38%,rg
 .rtools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-family:system-ui,sans-serif;margin-bottom:6px}.rtools .tab{padding:4px 12px}
 .rnotes{max-width:720px;margin:28px auto 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 18px;line-height:1.75}.rnotes summary{cursor:pointer;font-weight:700}
 .nav2{max-width:720px;margin-left:auto;margin-right:auto}
+
+.ghint .ytbtn{background:#ff0033;color:#fff;border:0}.ghint .ytbtn:hover{background:#d4002b}
