@@ -69,10 +69,10 @@
   {
    "id": "light",
    "order": 4,
-   "status": "soon",
+   "status": "live",
    "color": "#f59e0b",
    "icon": "빛",
-   "file": null,
+   "file": "data/light.json",
    "kind": "episodes",
    "title": {
     "ko": "빛이 머물던 자리",
@@ -80,9 +80,9 @@
     "vn": "Nơi ánh sáng ở lại"
    },
    "desc": {
-    "ko": "세 번의 만남, 24화. 준비 중입니다.",
-    "en": "Three meetings, 24 episodes. Coming soon.",
-    "vn": "Ba lần gặp gỡ, 24 tập. Sắp ra mắt."
+    "ko": "세 번의 만남, 24화 소설. 한국어는 브런치에서, 베트남어는 여기서 읽어요.",
+    "en": "A 24-chapter novel in three meetings. Read Korean on Brunch, Vietnamese here.",
+    "vn": "Tiểu thuyết 24 chương, ba lần gặp gỡ. Bản tiếng Hàn trên Brunch, bản tiếng Việt đọc tại đây."
    }
   }
  ],

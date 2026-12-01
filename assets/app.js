@@ -55,7 +55,41 @@ if(wide){app.innerHTML='<section class="whero"><div class="whero-in"><span class
 +'<h2>'+t('latest')+'</h2><div class="grid">'+S.series.map(s=>'<a class="card series" style="--c:'+s.color+'" href="#/s/'+s.id+'"><div class="ic">'+s.icon+'</div><h3>'+esc(T(s.title))+'</h3><p>'+esc(T(s.desc))+'</p><p style="margin-top:10px"><span class="badge '+s.status+'">'+(s.status==='live'?'● LIVE':t('soon'))+'</span></p></a>').join('')+'</div>'}}
 function epCard(sid,e,c){const d=done()[sid+'/'+e.id];const y=e.youtube||{};const has={l:y.lecture&&(y.lecture.en||y.lecture.vn),s:(y.song&&(y.song.en||y.song.vn))||e.song,h:e.lesson&&(e.lesson.en||e.lesson.vn),a:e.audiobook};
 return '<a class="card ep" style="--c:'+c+'" href="#/e/'+sid+'/'+e.id+'"><span class="no">'+(e.intro?'INTRO':(sid==='dasibom'||sid==='hangeul'?'EP ':'')+String(e.no).padStart(2,'0'))+(d?' ✓':'')+'</span><h4>'+esc(T(e.title)||e.title.en)+'</h4><div class="sub">'+esc(e.title.ko&&L!=='ko'?e.title.ko:(L==='ko'?(e.title.en||''):''))+'</div><div class="chips"><span class="chip '+(has.l?'on':'')+'">▶ '+t('lecture')+'</span>'+(sid==='hangeul'?'':'<span class="chip '+(has.s?'on':'')+'">♪ '+t('song')+'</span>')+(e.noLesson?'':'<span class="chip '+(has.h?'on':'')+'">📖 '+t('lesson')+'</span>')+(has.a?'<span class="chip on">🎧</span>':'')+'</div></a>'}
-async function seriesPage(sid){const S=await J('data/series.json');const s=S.series.find(x=>x.id===sid);if(!s)return home();
+// ---- 빛이 머물던 자리 (novel)
+const LT={ko:{tabs:['소설','오디오북','노래 강의','OST'],kr:'브런치에서 읽기 ↗',krs:'공개 예정',vi:'Đọc tiếng Việt',intro:'한국어 원문은 브런치에서, 베트남어 번역은 이 사이트에서 읽을 수 있어요.',note:'베트남어 번역은 아직 원어민 검수 전입니다.',notes:'각주 · 학습 포인트',toc:'목차',soon:'준비 중입니다.',int:'막간',ch:'화',prev:'이전',next:'다음'},
+en:{tabs:['Novel','Audiobook','Song lessons','OST'],kr:'Read on Brunch (Korean) ↗',krs:'Coming soon',vi:'Read in Vietnamese',intro:'Read the Korean original on Brunch, and the Vietnamese translation here on this site.',note:'The Vietnamese translation has not yet been reviewed by a native speaker.',notes:'Footnotes & study points',toc:'Contents',soon:'Coming soon.',int:'Interlude',ch:'',prev:'Prev',next:'Next'},
+vn:{tabs:['Tiểu thuyết','Sách nói','Bài giảng bài hát','OST'],kr:'Đọc bản tiếng Hàn (Brunch) ↗',krs:'Sắp đăng',vi:'Đọc tiếng Việt',intro:'Bản gốc tiếng Hàn đọc trên Brunch, bản dịch tiếng Việt đọc ngay tại trang này.',note:'Bản dịch tiếng Việt chưa được người bản ngữ kiểm tra.',notes:'Chú thích và điểm học tập',toc:'Mục lục',soon:'Sắp ra mắt.',int:'Khoảng lặng',ch:'',prev:'Trước',next:'Sau'}};
+const md=s=>{const inl=x=>esc(x).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');const out=[];let list=null;
+for(const raw of String(s).split(/\n/)){const l=raw.trim();let m;
+if(!l){if(list){out.push('</'+list+'>');list=null}continue}
+if(/^-{3,}$/.test(l)){if(list){out.push('</'+list+'>');list=null}out.push('<hr>');continue}
+if((m=l.match(/^(\d+)\.\s+(.*)$/))){if(list!=='ol'){if(list)out.push('</'+list+'>');out.push('<ol>');list='ol'}out.push('<li>'+inl(m[2])+'</li>');continue}
+if((m=l.match(/^[-•]\s+(.*)$/))){if(list!=='ul'){if(list)out.push('</'+list+'>');out.push('<ul>');list='ul'}out.push('<li>'+inl(m[1])+'</li>');continue}
+if(list){out.push('</'+list+'>');list=null}out.push('<p>'+inl(l)+'</p>')}
+if(list)out.push('</'+list+'>');return out.join('')};
+let LTAB=0;
+async function lightPage(s){const D=await J('data/light.json');const x=LT[L];
+const lab=i=>i.kind==='ep'?String(i.no).padStart(2,'0'):x.int;
+const row=i=>'<div class="lrow"><span class="lno">'+lab(i)+'</span><div class="ltt"><b>'+esc(L==='vn'?i.vi:i.ko)+'</b><small>'+esc(L==='vn'?i.ko:i.vi)+'</small></div><div class="lbt">'+(i.brunch?'<a class="btn small ghost" target="_blank" rel="noopener" href="'+i.brunch+'">'+x.kr+'</a>':'<span class="chip">'+x.krs+'</span>')+'<a class="btn small" href="#/n/'+i.id+'">'+x.vi+'</a></div></div>';
+const draw=()=>{let h='<div class="crumb"><a href="#/">'+t('home')+'</a> / '+esc(T(s.title))+'</div><h1 style="margin:0">'+esc(T(s.title))+'</h1><p class="mut">'+esc(T(s.desc))+'</p>';
+h+='<div class="tabs">'+x.tabs.map((n,i)=>'<button class="tab '+(i===LTAB?'on':'')+'" data-lt="'+i+'" style="--c:'+s.color+'">'+esc(n)+'</button>').join('')+'</div>';
+if(LTAB===0){h+='<p class="mut">'+esc(x.intro)+'</p><p class="lnote">'+esc(x.note)+'</p>';
+for(const p of D.parts)h+='<div class="dept">'+esc(T(p.title))+'</div><div class="ltoc">'+D.items.filter(i=>i.part===p.id).map(row).join('')+'</div>'}
+else h+='<div class="empty">'+esc(x.soon)+'</div>';
+app.innerHTML=h;app.querySelectorAll('[data-lt]').forEach(b=>b.onclick=()=>{LTAB=+b.dataset.lt;draw()})};draw()}
+async function novelPage(id){const D=await J('data/light.json');const k=D.items.findIndex(i=>i.id===id);if(k<0)return home();const it=D.items[k];const R=await J('data/light/vi/'+id+'.json');const x=LT[L];
+const S=await J('data/series.json');const s=S.series.find(q=>q.id==='light');const part=D.parts.find(p=>p.id===it.part);
+const lab=it.kind==='ep'?(L==='ko'?it.no+'화':(L==='vn'?'Chương ':'Ch. ')+it.no):x.int;
+const pv=D.items[k-1],nx=D.items[k+1];const fsz=+(localStorage.kssFs||18);
+let h='<div class="crumb"><a href="#/">'+t('home')+'</a> / <a href="#/s/light">'+esc(T(s.title))+'</a> / '+esc(lab)+'</div>';
+h+='<div class="read" style="--rfs:'+fsz+'px"><div class="mut" style="font-family:inherit;font-size:14px">'+esc(T(part.title))+'</div><h1 style="margin:4px 0 6px">'+esc(it.vi)+'</h1><div class="mut" style="margin-bottom:14px">'+esc(it.ko)+'</div>';
+h+='<div class="rtools"><button class="tab" data-fs="-1">A−</button><button class="tab" data-fs="1">A+</button>'+(it.brunch?'<a class="btn small ghost" target="_blank" rel="noopener" href="'+it.brunch+'">'+x.kr+'</a>':'')+'</div>';
+h+='<p class="lnote">'+esc(x.note)+'</p>'+md(R.b)+'</div>';
+h+='<details class="rnotes"><summary>'+esc(x.notes)+'</summary>'+md(R.n)+'</details>';
+h+='<div class="nav2">'+(pv?'<a class="btn ghost small" href="#/n/'+pv.id+'">← '+x.prev+'</a>':'<span></span>')+'<a class="btn ghost small" href="#/s/light">'+x.toc+'</a>'+(nx?'<a class="btn small" href="#/n/'+nx.id+'">'+x.next+' →</a>':'<span></span>')+'</div>';
+app.innerHTML=h;app.querySelectorAll('[data-fs]').forEach(b=>b.onclick=()=>{const v=Math.max(14,Math.min(28,(+(localStorage.kssFs||18))+2*(+b.dataset.fs)));localStorage.kssFs=v;app.querySelector('.read').style.setProperty('--rfs',v+'px')});
+const box=document.createElement('div');app.append(box);comments(box,'light/'+id)}
+async function seriesPage(sid){const S=await J('data/series.json');const s=S.series.find(x=>x.id===sid);if(!s)return home();if(sid==='light')return lightPage(s);
 let h='<div class="crumb"><a href="#/">'+t('home')+'</a> / '+esc(T(s.title))+'</div><h1 style="margin:0">'+esc(T(s.title))+'</h1><p class="mut">'+esc(T(s.desc))+'</p>';
 if(!s.file){app.innerHTML=h+'<div class="empty">'+t('soon')+'</div>';return}
 h+=clsw();
@@ -102,7 +136,7 @@ const close=()=>{localStorage.kssGuideSeen='1';d.remove();window.__ghintRefresh=
 const fill=()=>{const m=M[L]||M.en;d.innerHTML='<span>'+m[0]+'</span><a class="btn small" href="#/guide">'+m[1]+'</a><button class="gx" aria-label="close">'+m[2]+'</button>';d.querySelector('a').onclick=close;d.querySelector('.gx').onclick=close};
 fill();window.__ghintRefresh=fill})();
 async function route(){const h=location.hash.replace(/^#\/?/,'').split('/');window.__refresh=null;
-try{if(!h[0])await home();else if(h[0]==='s')await seriesPage(h[1]);else if(h[0]==='e')await epPage(h[1],h[2]);else if(h[0]==='v')await videoPage(h[1]);else if(h[0]==='library')await library();else if(h[0]==='board')await board();else if(h[0]==='guide')await guide();else await home()}catch(err){app.innerHTML='<div class="empty">Error: '+esc(err.message)+'</div>'}
+try{if(!h[0])await home();else if(h[0]==='s')await seriesPage(h[1]);else if(h[0]==='e')await epPage(h[1],h[2]);else if(h[0]==='v')await videoPage(h[1]);else if(h[0]==='n')await novelPage(h[1]);else if(h[0]==='library')await library();else if(h[0]==='board')await board();else if(h[0]==='guide')await guide();else await home()}catch(err){app.innerHTML='<div class="empty">Error: '+esc(err.message)+'</div>'}
 window.scrollTo(0,0)}
 $('#lang').value=L;$('#lang').onchange=e=>{L=e.target.value;localStorage.kssLang=L;if(window.__ghintRefresh)window.__ghintRefresh();if(L!=='ko'){CL=L;localStorage.kssCL=L}document.documentElement.lang=L==='vn'?'vi':L;route()};
 $('#theme').onclick=()=>{const d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;localStorage.kssTheme=d};
