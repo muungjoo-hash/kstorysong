@@ -42,6 +42,7 @@ const pins=[
 ['factory',44,42,'#/s/factory',{ko:'공장 한국어',en:'Factory Korean',vn:'Tiếng Hàn nhà máy'}],
 ['song',84,82,'#/s/dasibom',{ko:'다시, 봄',en:'Again, Spring',vn:'Xuân lại về'}],
 ['story',82,22,'#/s/light',{ko:'빛이 머물던 자리',en:'Where the Light Lingered',vn:'Nơi Ánh Sáng Lưu Lại'}],
+['reading',72,55,'#/s/reading',{"ko":"읽고있나요","en":"읽고있나요","vn":"읽고있나요"}],
 ['lib',10,80,'#/library',{ko:'자료실',en:'Library',vn:'Thư viện'}],
 ['board',54,18,'#/board',{ko:'게시판',en:'Board',vn:'Bảng tin'}]];
 const wide=!/hero=a/.test(location.search+location.hash);

@@ -84,6 +84,25 @@
     "en": "A 24-chapter novel in three meetings. Read Korean on Brunch, Vietnamese and English here.",
     "vn": "Tiểu thuyết 24 chương, ba lần gặp gỡ. Bản tiếng Hàn trên Brunch, tiếng Việt và tiếng Anh đọc tại đây."
    }
+  },
+  {
+   "id": "reading",
+   "order": 5,
+   "status": "soon",
+   "color": "#7c6498",
+   "icon": "읽",
+   "file": null,
+   "kind": "episodes",
+   "title": {
+    "ko": "읽고있나요",
+    "en": "읽고있나요",
+    "vn": "읽고있나요"
+   },
+   "desc": {
+    "ko": "다음 브런치 소설",
+    "en": "The next novel on Brunch",
+    "vn": "Tiểu thuyết tiếp theo trên Brunch"
+   }
   }
  ],
  "other": [
