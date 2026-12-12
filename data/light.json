@@ -1,469 +1,517 @@
 {
- "parts": [
-  {
-   "id": 1,
-   "title": {
-    "ko": "1부. 열여덟의 하노이 (2002년 8월 ~ 2003년 3월)",
-    "en": "Part 1. Hanoi at Eighteen (Aug 2002 – Mar 2003)",
-    "vn": "Phần 1. Hà Nội tuổi mười tám (8/2002 ~ 3/2003)"
-   }
-  },
-  {
-   "id": 2,
-   "title": {
-    "ko": "2부. 도쿄의 계절 (2011년 11월 ~ 2012년 2월)",
-    "en": "Part 2. Seasons in Tokyo (Nov 2011 – Feb 2012)",
-    "vn": "Phần 2. Mùa của Tokyo (11/2011 ~ 2/2012)"
-   }
-  },
-  {
-   "id": 3,
-   "title": {
-    "ko": "3부. 다시 돌아온 하노이 (2026년 8월)",
-    "en": "Part 3. Back in Hanoi (Aug 2026)",
-    "vn": "Phần 3. Trở lại Hà Nội (8/2026)"
-   }
-  }
- ],
- "items": [
-  {
-   "id": "01",
-   "kind": "ep",
-   "no": 1,
-   "part": 1,
-   "ko": "낯선 골목의 오후, 그리고 첫 인사",
-   "vi": "Buổi chiều nơi con ngõ lạ, và lời chào đầu tiên",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/4",
-   "ab": "p9YbSmQy3vg",
-   "en": "An Afternoon in an Unfamiliar Alley, and the First Greeting"
-  },
-  {
-   "id": "02",
-   "kind": "ep",
-   "no": 2,
-   "part": 1,
-   "ko": "시장 어귀에서 배운 첫 문장",
-   "vi": "Câu văn đầu tiên học được nơi đầu chợ",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/5",
-   "ab": "lFvd8cyNu6I",
-   "en": "The First Sentence Learned at the Market Entrance"
-  },
-  {
-   "id": "03",
-   "kind": "ep",
-   "no": 3,
-   "part": 1,
-   "ko": "버스를 놓친 저녁, 나란히 걸은 길",
-   "vi": "Buổi chiều muộn lỡ chuyến xe buýt, con đường bước song song",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/6",
-   "ab": "tZHnHpemT-A",
-   "en": "An Evening After Missing the Bus, a Road Walked Side by Side"
-  },
-  {
-   "id": "04",
-   "kind": "ep",
-   "no": 4,
-   "part": 1,
-   "ko": "작은 수첩에 적힌 서툰 글씨들",
-   "vi": "Những nét chữ vụng về trong cuốn sổ tay nhỏ",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/7",
-   "en": "Clumsy Handwriting in a Small Notebook"
-  },
-  {
-   "id": "05",
-   "kind": "ep",
-   "no": 5,
-   "part": 1,
-   "ko": "성조와 발음, 천천히 다시",
-   "vi": "Thanh điệu và phát âm, chậm rãi làm lại",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/8",
-   "en": "Tones and Pronunciation, Slowly Once Again"
-  },
-  {
-   "id": "06",
-   "kind": "ep",
-   "no": 6,
-   "part": 1,
-   "ko": "양철 지붕을 두드리는 열대 소나기",
-   "vi": "Cơn mưa rào nhiệt đới gõ nhịp trên mái tôn",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/9",
-   "en": "Tropical Downpour Beating on the Tin Roof"
-  },
-  {
-   "id": "07",
-   "kind": "ep",
-   "no": 7,
-   "part": 1,
-   "ko": "연유 커피가 녹아내리는 시간",
-   "vi": "Khoảng thời gian cà phê sữa tan chảy",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/10",
-   "en": "The Time Condensed Milk Dissolves into Coffee"
-  },
-  {
-   "id": "08",
-   "kind": "ep",
-   "no": 8,
-   "part": 1,
-   "ko": "겨울의 호숫가, 그리고 마지막 토요일",
-   "vi": "Bờ hồ mùa đông, và ngày thứ Bảy cuối cùng",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/11",
-   "en": "The Winter Lakeside, and the Final Saturday"
-  },
-  {
-   "id": "m1",
-   "kind": "int",
-   "no": null,
-   "part": 1,
-   "ko": "같은 날, 삼 분",
-   "vi": "Cùng ngày hôm ấy, ba phút",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/12",
-   "en": "Three Minutes on That Same Day"
-  },
-  {
-   "id": "09",
-   "kind": "ep",
-   "no": 9,
-   "part": 2,
-   "ko": "도쿄의 늦가을, 도서관 계단에서",
-   "vi": "Cuối thu Tokyo, trên bậc thềm thư viện",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/13",
-   "en": "Late Autumn in Tokyo, on the Library Steps"
-  },
-  {
-   "id": "10",
-   "kind": "ep",
-   "no": 10,
-   "part": 2,
-   "ko": "“정말 너야?” 멈춰 선 발걸음",
-   "vi": "“Đúng là em rồi sao?” Bước chân dừng lại",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/14",
-   "en": "“Is It Really You?” Feet Frozen in Place"
-  },
-  {
-   "id": "11",
-   "kind": "ep",
-   "no": 11,
-   "part": 2,
-   "ko": "쌀쌀한 밤, 따뜻한 국물 앞에서",
-   "vi": "Đêm se lạnh, trước bát canh nóng hổi",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/15",
-   "en": "A Chilly Night, Before Steaming Broth"
-  },
-  {
-   "id": "12",
-   "kind": "ep",
-   "no": 12,
-   "part": 2,
-   "ko": "‘Ánh ơi’, 그리고 빠진 호칭",
-   "vi": "‘Ánh ơi’, và tiếng gọi thiếu vắng danh xưng",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/16",
-   "en": "‘Ánh ơi’, and the Missing Honorific"
-  },
-  {
-   "id": "13",
-   "kind": "ep",
-   "no": 13,
-   "part": 2,
-   "ko": "책방과 산책길, 길어진 대화",
-   "vi": "Hiệu sách cũ và con đường dạo bộ, những câu chuyện dài thêm",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/17",
-   "en": "Secondhand Bookstores and Riverside Walks, Lengthening Conversations"
-  },
-  {
-   "id": "14",
-   "kind": "ep",
-   "no": 14,
-   "part": 2,
-   "ko": "닿을 듯 말 듯한 거리",
-   "vi": "Khoảng cách dường như chạm tới, mà chẳng thể chạm vào",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/18",
-   "en": "A Distance Almost Touched, Yet Never Reached"
-  },
-  {
-   "id": "15",
-   "kind": "ep",
-   "no": 15,
-   "part": 2,
-   "ko": "“나, 아마 오래 못 있을 것 같아”",
-   "vi": "“Chị, có lẽ không ở lại đây được lâu nữa”",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/19",
-   "en": "“I Don’t Think I Can Stay Much Longer”"
-  },
-  {
-   "id": "16",
-   "kind": "ep",
-   "no": 16,
-   "part": 2,
-   "ko": "개찰구 앞, 말하지 못한 문장들",
-   "vi": "Trước cửa soát vé, những câu từ chưa kịp thốt ra",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/20",
-   "en": "Before the Ticket Gate, Sentences Left Unsaid"
-  },
-  {
-   "id": "m2",
-   "kind": "int",
-   "no": null,
-   "part": 2,
-   "ko": "같은 날, 한 줄",
-   "vi": "Cùng một ngày, một dòng tin nhắn",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/21",
-   "en": "The Same Day, A Single Line"
-  },
-  {
-   "id": "17",
-   "kind": "ep",
-   "no": 17,
-   "part": 3,
-   "ko": "마흔둘, 스물네 해 만의 도시",
-   "vi": "Tuổi bốn mươi hai, thành phố sau hai mươi tư năm",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/22",
-   "en": "Forty-Two, a City After Twenty-Four Years"
-  },
-  {
-   "id": "18",
-   "kind": "ep",
-   "no": 18,
-   "part": 3,
-   "ko": "호숫가의 아침, 시장과 처마",
-   "vi": "Buổi sáng bên hồ, khu chợ và mái hiên",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/23",
-   "en": "Morning by the Lake, Market and Eaves"
-  },
-  {
-   "id": "19",
-   "kind": "ep",
-   "no": 19,
-   "part": 3,
-   "ko": "노란 벽 대신 들어선 유리 카페",
-   "vi": "Quán cà phê kính mọc lên thay bức tường vàng",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/24",
-   "en": "A Glass Cafe in Place of the Yellow Wall"
-  },
-  {
-   "id": "20",
-   "kind": "ep",
-   "no": 20,
-   "part": 3,
-   "ko": "유리창 너머, 이 초",
-   "vi": "Hai giây qua ô cửa kính",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/25",
-   "en": "Through the Glass, Two Seconds"
-  },
-  {
-   "id": "21",
-   "kind": "ep",
-   "no": 21,
-   "part": 3,
-   "ko": "부르지 않은 이름, 쓰다 지운 문장",
-   "vi": "Cái tên không gọi, câu từ viết rồi lại xóa",
-   "brunch": "https://brunch.co.kr/@50e57be9c087433/26",
-   "en": "An Unspoken Name, a Deleted Sentence"
-  },
-  {
-   "id": "22",
-   "kind": "ep",
-   "no": 22,
-   "part": 3,
-   "ko": "소나기, 길 잃은 아이, 그리고 한 사람의 이름",
-   "vi": "Cơn mưa rào, đứa trẻ lạc đường, và cái tên của một người",
-   "brunch": null,
-   "en": "Sudden Shower, a Lost Child, and One Person's Name"
-  },
-  {
-   "id": "23",
-   "kind": "ep",
-   "no": 23,
-   "part": 3,
-   "ko": "수첩 속 쪽지",
-   "vi": "Mẩu giấy trong cuốn sổ tay",
-   "brunch": null,
-   "en": "The Note Inside the Notebook"
-  },
-  {
-   "id": "24",
-   "kind": "ep",
-   "no": 24,
-   "part": 3,
-   "ko": "빛이 머물던 자리",
-   "vi": "Nơi ánh sáng lưu lại",
-   "brunch": null,
-   "en": "Where the Light Lingered"
-  },
-  {
-   "id": "m3",
-   "kind": "int",
-   "no": null,
-   "part": 3,
-   "ko": "일요일 밤 (22화의 밤)",
-   "vi": "Đêm Chủ nhật (Đêm của Chương 22)",
-   "brunch": null,
-   "en": "Sunday Night (The Night of Chapter 22)"
-  }
- ],
- "ost": [
-  {
-   "no": 1,
-   "ko": "일곱 시 전까지만",
-   "en": "Until Seven",
-   "vn": "Chỉ đến bảy giờ thôi",
-   "yt": {
-    "en": "DL0HJ_kPks8",
-    "vn": "MnC1j4m7gDQ"
-   },
-   "lec": {
-    "en": "3m5BPHe96QQ",
-    "vn": "Frg1BRT7l5c"
-   }
-  },
-  {
-   "no": 2,
-   "ko": "Sáng, 올라가는 소리",
-   "en": "Sáng, the Rising Tone",
-   "vn": "Sáng, âm đi lên",
-   "yt": {
-    "en": "AAbkhAyMO9k",
-    "vn": "KVJ_M_Xu6Uk"
-   }
-  },
-  {
-   "no": 3,
-   "ko": "연유 번진 오후",
-   "en": "The Afternoon the Milk Spread",
-   "vn": "Buổi chiều sữa đặc loang ra",
-   "yt": {
-    "en": "38pSsivIdS8",
-    "vn": "FiCJ6cj2o1w"
-   }
-  },
-  {
-   "no": 4,
-   "ko": "네번 접은 쪽지",
-   "en": "The Note Folded Four Times",
-   "vn": "Mảnh giấy gấp bốn lần",
-   "yt": {
-    "en": "EsCBTSqx5YE",
-    "vn": "LRHRy8dgh3Y"
-   }
-  },
-  {
-   "no": 5,
-   "ko": "은행잎 계단",
-   "en": "Ginkgo Stairs",
-   "vn": "Bậc thang lá bạch quả",
-   "yt": {
-    "en": "okSLiJY2cUc",
-    "vn": "YDIh9uDyysw"
-   }
-  },
-  {
-   "no": 6,
-   "ko": "한 글자의 온기",
-   "en": "The Warmth of One Syllable",
-   "vn": "Hơi ấm của một chữ",
-   "yt": {
-    "en": "mq4DfSUwHAY",
-    "vn": "CJykXuw8y_Q"
-   }
-  },
-  {
-   "no": 7,
-   "ko": "닿지 않는 손",
-   "en": "Hands That Don’t Touch",
-   "vn": "Bàn tay không chạm tới",
-   "yt": {
-    "en": "_OwdtKz4Y0c",
-    "vn": "WqDCHZ3Ffdo"
-   }
-  },
-  {
-   "no": 8,
-   "ko": "개찰구에 남은 우리의 겨울",
-   "en": "Our Winter Left at the Ticket Gate",
-   "vn": "Mùa đông ở lại cửa soát vé",
-   "yt": {
-    "en": "-7_pZ3OsHrY",
-    "vn": "7EClpzVLGAo"
-   }
-  },
-  {
-   "no": 9,
-   "ko": "스물네 해의 오후",
-   "en": "An Afternoon After Twenty-Four Years",
-   "vn": "Buổi chiều sau hai mươi bốn năm",
-   "yt": {
-    "en": "LimlvxNwNjM",
-    "vn": "HhwViNBapp8"
-   }
-  },
-  {
-   "no": 10,
-   "ko": "유리 한 장 사이 2초",
-   "en": "Two Seconds Behind a Pane of Glass",
-   "vn": "Hai giây qua một tấm kính",
-   "yt": {
-    "en": "4kGSyVMEMxo",
-    "vn": "jUc9vs91qJ8"
-   }
-  },
-  {
-   "no": 11,
-   "ko": "소리 없이 닫힌 우리의 계절",
-   "en": "Our Season, Closed Without a Sound",
-   "vn": "Mùa của chúng ta khép lại không tiếng",
-   "yt": {
-    "en": "Q-PqGrWBTf8",
-    "vn": "8tPT2ktfLb4"
-   }
-  },
-  {
-   "no": 12,
-   "ko": "빛이 머물던 자리",
-   "en": "Where the Light Lingered",
-   "vn": "Nơi ánh sáng từng ở lại",
-   "yt": {
-    "en": "cuK-LsVNVqk",
-    "vn": "0gkh2ox59ss"
-   }
-  },
-  {
-   "no": 13,
-   "ko": "엔딩 감정선 1",
-   "en": "Ending Emotions I",
-   "vn": "Cảm xúc kết thúc I",
-   "yt": {
-    "en": "MMoleK6SpQk",
-    "vn": "MMoleK6SpQk"
-   }
-  },
-  {
-   "no": 14,
-   "ko": "엔딩 감정선 2",
-   "en": "Ending Emotions II",
-   "vn": "Cảm xúc kết thúc II",
-   "yt": {
-    "en": "gV-B3nBs0P4",
-    "vn": "gV-B3nBs0P4"
-   }
-  },
-  {
-   "no": 15,
-   "ko": "The Final Ascent",
-   "en": "The Final Ascent I",
-   "vn": "Chặng leo cuối cùng I",
-   "yt": {
-    "en": "ptG_DyaQJ8A",
-    "vn": "ptG_DyaQJ8A"
-   }
-  },
-  {
-   "no": 16,
-   "ko": "The Final Ascent",
-   "en": "The Final Ascent II",
-   "vn": "Chặng leo cuối cùng II",
-   "yt": {
-    "en": "AWzm9r20Xns",
-    "vn": "AWzm9r20Xns"
-   }
-  }
- ]
+  "parts": [
+    {
+      "id": 1,
+      "title": {
+        "ko": "1부. 열여덟의 하노이 (2002년 8월 ~ 2003년 3월)",
+        "en": "Part 1. Hanoi at Eighteen (Aug 2002 – Mar 2003)",
+        "vn": "Phần 1. Hà Nội tuổi mười tám (8/2002 ~ 3/2003)"
+      }
+    },
+    {
+      "id": 2,
+      "title": {
+        "ko": "2부. 도쿄의 계절 (2011년 11월 ~ 2012년 2월)",
+        "en": "Part 2. Seasons in Tokyo (Nov 2011 – Feb 2012)",
+        "vn": "Phần 2. Mùa của Tokyo (11/2011 ~ 2/2012)"
+      }
+    },
+    {
+      "id": 3,
+      "title": {
+        "ko": "3부. 다시 돌아온 하노이 (2026년 8월)",
+        "en": "Part 3. Back in Hanoi (Aug 2026)",
+        "vn": "Phần 3. Trở lại Hà Nội (8/2026)"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "kind": "ep",
+      "no": 1,
+      "part": 1,
+      "ko": "낯선 골목의 오후, 그리고 첫 인사",
+      "vi": "Buổi chiều nơi con ngõ lạ, và lời chào đầu tiên",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/4",
+      "ab": "p9YbSmQy3vg",
+      "en": "An Afternoon in an Unfamiliar Alley, and the First Greeting"
+    },
+    {
+      "id": "02",
+      "kind": "ep",
+      "no": 2,
+      "part": 1,
+      "ko": "시장 어귀에서 배운 첫 문장",
+      "vi": "Câu văn đầu tiên học được nơi đầu chợ",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/5",
+      "ab": "lFvd8cyNu6I",
+      "en": "The First Sentence Learned at the Market Entrance"
+    },
+    {
+      "id": "03",
+      "kind": "ep",
+      "no": 3,
+      "part": 1,
+      "ko": "버스를 놓친 저녁, 나란히 걸은 길",
+      "vi": "Buổi chiều muộn lỡ chuyến xe buýt, con đường bước song song",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/6",
+      "ab": "tZHnHpemT-A",
+      "en": "An Evening After Missing the Bus, a Road Walked Side by Side"
+    },
+    {
+      "id": "04",
+      "kind": "ep",
+      "no": 4,
+      "part": 1,
+      "ko": "작은 수첩에 적힌 서툰 글씨들",
+      "vi": "Những nét chữ vụng về trong cuốn sổ tay nhỏ",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/7",
+      "en": "Clumsy Handwriting in a Small Notebook"
+    },
+    {
+      "id": "05",
+      "kind": "ep",
+      "no": 5,
+      "part": 1,
+      "ko": "성조와 발음, 천천히 다시",
+      "vi": "Thanh điệu và phát âm, chậm rãi làm lại",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/8",
+      "en": "Tones and Pronunciation, Slowly Once Again"
+    },
+    {
+      "id": "06",
+      "kind": "ep",
+      "no": 6,
+      "part": 1,
+      "ko": "양철 지붕을 두드리는 열대 소나기",
+      "vi": "Cơn mưa rào nhiệt đới gõ nhịp trên mái tôn",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/9",
+      "en": "Tropical Downpour Beating on the Tin Roof"
+    },
+    {
+      "id": "07",
+      "kind": "ep",
+      "no": 7,
+      "part": 1,
+      "ko": "연유 커피가 녹아내리는 시간",
+      "vi": "Khoảng thời gian cà phê sữa tan chảy",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/10",
+      "en": "The Time Condensed Milk Dissolves into Coffee"
+    },
+    {
+      "id": "08",
+      "kind": "ep",
+      "no": 8,
+      "part": 1,
+      "ko": "겨울의 호숫가, 그리고 마지막 토요일",
+      "vi": "Bờ hồ mùa đông, và ngày thứ Bảy cuối cùng",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/11",
+      "en": "The Winter Lakeside, and the Final Saturday"
+    },
+    {
+      "id": "m1",
+      "kind": "int",
+      "no": null,
+      "part": 1,
+      "ko": "같은 날, 삼 분",
+      "vi": "Cùng ngày hôm ấy, ba phút",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/12",
+      "en": "Three Minutes on That Same Day"
+    },
+    {
+      "id": "09",
+      "kind": "ep",
+      "no": 9,
+      "part": 2,
+      "ko": "도쿄의 늦가을, 도서관 계단에서",
+      "vi": "Cuối thu Tokyo, trên bậc thềm thư viện",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/13",
+      "en": "Late Autumn in Tokyo, on the Library Steps"
+    },
+    {
+      "id": "10",
+      "kind": "ep",
+      "no": 10,
+      "part": 2,
+      "ko": "“정말 너야?” 멈춰 선 발걸음",
+      "vi": "“Đúng là em rồi sao?” Bước chân dừng lại",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/14",
+      "en": "“Is It Really You?” Feet Frozen in Place"
+    },
+    {
+      "id": "11",
+      "kind": "ep",
+      "no": 11,
+      "part": 2,
+      "ko": "쌀쌀한 밤, 따뜻한 국물 앞에서",
+      "vi": "Đêm se lạnh, trước bát canh nóng hổi",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/15",
+      "en": "A Chilly Night, Before Steaming Broth"
+    },
+    {
+      "id": "12",
+      "kind": "ep",
+      "no": 12,
+      "part": 2,
+      "ko": "‘Ánh ơi’, 그리고 빠진 호칭",
+      "vi": "‘Ánh ơi’, và tiếng gọi thiếu vắng danh xưng",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/16",
+      "en": "‘Ánh ơi’, and the Missing Honorific"
+    },
+    {
+      "id": "13",
+      "kind": "ep",
+      "no": 13,
+      "part": 2,
+      "ko": "책방과 산책길, 길어진 대화",
+      "vi": "Hiệu sách cũ và con đường dạo bộ, những câu chuyện dài thêm",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/17",
+      "en": "Secondhand Bookstores and Riverside Walks, Lengthening Conversations"
+    },
+    {
+      "id": "14",
+      "kind": "ep",
+      "no": 14,
+      "part": 2,
+      "ko": "닿을 듯 말 듯한 거리",
+      "vi": "Khoảng cách dường như chạm tới, mà chẳng thể chạm vào",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/18",
+      "en": "A Distance Almost Touched, Yet Never Reached"
+    },
+    {
+      "id": "15",
+      "kind": "ep",
+      "no": 15,
+      "part": 2,
+      "ko": "“나, 아마 오래 못 있을 것 같아”",
+      "vi": "“Chị, có lẽ không ở lại đây được lâu nữa”",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/19",
+      "en": "“I Don’t Think I Can Stay Much Longer”"
+    },
+    {
+      "id": "16",
+      "kind": "ep",
+      "no": 16,
+      "part": 2,
+      "ko": "개찰구 앞, 말하지 못한 문장들",
+      "vi": "Trước cửa soát vé, những câu từ chưa kịp thốt ra",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/20",
+      "en": "Before the Ticket Gate, Sentences Left Unsaid"
+    },
+    {
+      "id": "m2",
+      "kind": "int",
+      "no": null,
+      "part": 2,
+      "ko": "같은 날, 한 줄",
+      "vi": "Cùng một ngày, một dòng tin nhắn",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/21",
+      "en": "The Same Day, A Single Line"
+    },
+    {
+      "id": "17",
+      "kind": "ep",
+      "no": 17,
+      "part": 3,
+      "ko": "마흔둘, 스물네 해 만의 도시",
+      "vi": "Tuổi bốn mươi hai, thành phố sau hai mươi tư năm",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/22",
+      "en": "Forty-Two, a City After Twenty-Four Years"
+    },
+    {
+      "id": "18",
+      "kind": "ep",
+      "no": 18,
+      "part": 3,
+      "ko": "호숫가의 아침, 시장과 처마",
+      "vi": "Buổi sáng bên hồ, khu chợ và mái hiên",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/23",
+      "en": "Morning by the Lake, Market and Eaves"
+    },
+    {
+      "id": "19",
+      "kind": "ep",
+      "no": 19,
+      "part": 3,
+      "ko": "노란 벽 대신 들어선 유리 카페",
+      "vi": "Quán cà phê kính mọc lên thay bức tường vàng",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/24",
+      "en": "A Glass Cafe in Place of the Yellow Wall"
+    },
+    {
+      "id": "20",
+      "kind": "ep",
+      "no": 20,
+      "part": 3,
+      "ko": "유리창 너머, 이 초",
+      "vi": "Hai giây qua ô cửa kính",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/25",
+      "en": "Through the Glass, Two Seconds"
+    },
+    {
+      "id": "21",
+      "kind": "ep",
+      "no": 21,
+      "part": 3,
+      "ko": "부르지 않은 이름, 쓰다 지운 문장",
+      "vi": "Cái tên không gọi, câu từ viết rồi lại xóa",
+      "brunch": "https://brunch.co.kr/@50e57be9c087433/26",
+      "en": "An Unspoken Name, a Deleted Sentence"
+    },
+    {
+      "id": "22",
+      "kind": "ep",
+      "no": 22,
+      "part": 3,
+      "ko": "소나기, 길 잃은 아이, 그리고 한 사람의 이름",
+      "vi": "Cơn mưa rào, đứa trẻ lạc đường, và cái tên của một người",
+      "brunch": null,
+      "en": "Sudden Shower, a Lost Child, and One Person's Name"
+    },
+    {
+      "id": "23",
+      "kind": "ep",
+      "no": 23,
+      "part": 3,
+      "ko": "수첩 속 쪽지",
+      "vi": "Mẩu giấy trong cuốn sổ tay",
+      "brunch": null,
+      "en": "The Note Inside the Notebook"
+    },
+    {
+      "id": "24",
+      "kind": "ep",
+      "no": 24,
+      "part": 3,
+      "ko": "빛이 머물던 자리",
+      "vi": "Nơi ánh sáng lưu lại",
+      "brunch": null,
+      "en": "Where the Light Lingered"
+    },
+    {
+      "id": "m3",
+      "kind": "int",
+      "no": null,
+      "part": 3,
+      "ko": "일요일 밤 (22화의 밤)",
+      "vi": "Đêm Chủ nhật (Đêm của Chương 22)",
+      "brunch": null,
+      "en": "Sunday Night (The Night of Chapter 22)"
+    }
+  ],
+  "ost": [
+    {
+      "no": 1,
+      "ko": "일곱 시 전까지만",
+      "en": "Until Seven",
+      "vn": "Chỉ đến bảy giờ thôi",
+      "yt": {
+        "en": "DL0HJ_kPks8",
+        "vn": "MnC1j4m7gDQ"
+      },
+      "lec": {
+        "en": "3m5BPHe96QQ",
+        "vn": "Frg1BRT7l5c"
+      },
+      "rev": {
+        "en": "/light-ost-review/ost01-en.html",
+        "vn": "/light-ost-review/ost01-vn.html"
+      }
+    },
+    {
+      "no": 2,
+      "ko": "Sáng, 올라가는 소리",
+      "en": "Sáng, the Rising Tone",
+      "vn": "Sáng, âm đi lên",
+      "yt": {
+        "en": "AAbkhAyMO9k",
+        "vn": "KVJ_M_Xu6Uk"
+      },
+      "rev": {
+        "en": "/light-ost-review/ost02-en.html",
+        "vn": "/light-ost-review/ost02-vn.html"
+      }
+    },
+    {
+      "no": 3,
+      "ko": "연유 번진 오후",
+      "en": "The Afternoon the Milk Spread",
+      "vn": "Buổi chiều sữa đặc loang ra",
+      "yt": {
+        "en": "38pSsivIdS8",
+        "vn": "FiCJ6cj2o1w"
+      },
+      "rev": {
+        "en": "/light-ost-review/ost03-en.html",
+        "vn": "/light-ost-review/ost03-vn.html"
+      }
+    },
+    {
+      "no": 4,
+      "ko": "네번 접은 쪽지",
+      "en": "The Note Folded Four Times",
+      "vn": "Mảnh giấy gấp bốn lần",
+      "yt": {
+        "en": "EsCBTSqx5YE",
+        "vn": "LRHRy8dgh3Y"
+      },
+      "rev": {
+        "en": "/light-ost-review/ost04-en.html",
+        "vn": "/light-ost-review/ost04-vn.html"
+      }
+    },
+    {
+      "no": 5,
+      "ko": "은행잎 계단",
+      "en": "Ginkgo Stairs",
+      "vn": "Bậc thang lá bạch quả",
+      "yt": {
+        "en": "okSLiJY2cUc",
+        "vn": "YDIh9uDyysw"
+      },
+      "rev": {
+        "en": "/light-ost-review/ost05-en.html",
+        "vn": "/light-ost-review/ost05-vn.html"
+      }
+    },
+    {
+      "no": 6,
+      "ko": "한 글자의 온기",
+      "en": "The Warmth of One Syllable",
+      "vn": "Hơi ấm của một chữ",
+      "yt": {
+        "en": "mq4DfSUwHAY",
+        "vn": "CJykXuw8y_Q"
+      },
+      "rev": {
+        "en": "/light-ost-review/ost06-en.html",
+        "vn": "/light-ost-review/ost06-vn.html"
+      }
+    },
+    {
+      "no": 7,
+      "ko": "닿지 않는 손",
+      "en": "Hands That Don’t Touch",
+      "vn": "Bàn tay không chạm tới",
+      "yt": {
+        "en": "_OwdtKz4Y0c",
+        "vn": "WqDCHZ3Ffdo"
+      },
+      "rev": {
+        "en": "/light-ost-review/ost07-en.html",
+        "vn": "/light-ost-review/ost07-vn.html"
+      }
+    },
+    {
+      "no": 8,
+      "ko": "개찰구에 남은 우리의 겨울",
+      "en": "Our Winter Left at the Ticket Gate",
+      "vn": "Mùa đông ở lại cửa soát vé",
+      "yt": {
+        "en": "-7_pZ3OsHrY",
+        "vn": "7EClpzVLGAo"
+      },
+      "rev": {
+        "en": "/light-ost-review/ost08-en.html",
+        "vn": "/light-ost-review/ost08-vn.html"
+      }
+    },
+    {
+      "no": 9,
+      "ko": "스물네 해의 오후",
+      "en": "An Afternoon After Twenty-Four Years",
+      "vn": "Buổi chiều sau hai mươi bốn năm",
+      "yt": {
+        "en": "LimlvxNwNjM",
+        "vn": "HhwViNBapp8"
+      },
+      "rev": {
+        "en": "/light-ost-review/ost09-en.html",
+        "vn": "/light-ost-review/ost09-vn.html"
+      }
+    },
+    {
+      "no": 10,
+      "ko": "유리 한 장 사이 2초",
+      "en": "Two Seconds Behind a Pane of Glass",
+      "vn": "Hai giây qua một tấm kính",
+      "yt": {
+        "en": "4kGSyVMEMxo",
+        "vn": "jUc9vs91qJ8"
+      },
+      "rev": {
+        "en": "/light-ost-review/ost10-en.html",
+        "vn": "/light-ost-review/ost10-vn.html"
+      }
+    },
+    {
+      "no": 11,
+      "ko": "소리 없이 닫힌 우리의 계절",
+      "en": "Our Season, Closed Without a Sound",
+      "vn": "Mùa của chúng ta khép lại không tiếng",
+      "yt": {
+        "en": "Q-PqGrWBTf8",
+        "vn": "8tPT2ktfLb4"
+      },
+      "rev": {
+        "en": "/light-ost-review/ost11-en.html",
+        "vn": "/light-ost-review/ost11-vn.html"
+      }
+    },
+    {
+      "no": 12,
+      "ko": "빛이 머물던 자리",
+      "en": "Where the Light Lingered",
+      "vn": "Nơi ánh sáng từng ở lại",
+      "yt": {
+        "en": "cuK-LsVNVqk",
+        "vn": "0gkh2ox59ss"
+      },
+      "rev": {
+        "en": "/light-ost-review/ost12-en.html",
+        "vn": "/light-ost-review/ost12-vn.html"
+      }
+    },
+    {
+      "no": 13,
+      "ko": "엔딩 감정선 1",
+      "en": "Ending Emotions I",
+      "vn": "Cảm xúc kết thúc I",
+      "yt": {
+        "en": "MMoleK6SpQk",
+        "vn": "MMoleK6SpQk"
+      }
+    },
+    {
+      "no": 14,
+      "ko": "엔딩 감정선 2",
+      "en": "Ending Emotions II",
+      "vn": "Cảm xúc kết thúc II",
+      "yt": {
+        "en": "gV-B3nBs0P4",
+        "vn": "gV-B3nBs0P4"
+      }
+    },
+    {
+      "no": 15,
+      "ko": "The Final Ascent",
+      "en": "The Final Ascent I",
+      "vn": "Chặng leo cuối cùng I",
+      "yt": {
+        "en": "ptG_DyaQJ8A",
+        "vn": "ptG_DyaQJ8A"
+      }
+    },
+    {
+      "no": 16,
+      "ko": "The Final Ascent",
+      "en": "The Final Ascent II",
+      "vn": "Chặng leo cuối cùng II",
+      "yt": {
+        "en": "AWzm9r20Xns",
+        "vn": "AWzm9r20Xns"
+      }
+    }
+  ]
 }
