@@ -6,8 +6,70 @@
   try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
   const entryLang = new URLSearchParams(location.search).get('lang');
   if (entryLang === 'en' || entryLang === 'vi') st.tr = entryLang;
+  // Published lessons in textbook/index.html order; keep this list in sync with that index.
+  const lessonGroups = {
+    A: 'A1 A2 A3 A4 A5 A6',
+    B: 'B1-1 B1-2 B1-3 B2-1 B2-2 B2-3 B3-1 B3-2 B3-3 B4-1 B4-2 B4-3 B5-1 B5-2 B5-3 B5-4 B6-1 B6-2 B6-3 B7-1 B7-2 B7-3 B8-1 B8-2 B8-3 B9-1 B9-2 B9-3 B10-1 B10-2 B10-3 B11-1 B11-2 B11-3 B12-1 B12-2 B12-3 B13-1 B13-2 B13-3 B14-1 B14-2 B14-3 B15-1 B15-2 B15-3 B16-1 B16-2 B16-3',
+    C: 'C1 C2 C3 C4',
+    D: 'D1 D2 D3 D4 D5'
+  };
+  const lessonOrder = Object.entries(lessonGroups).flatMap(([group, ids]) =>
+    ids.split(' ').map(id => ({id, group}))
+  );
+  const navigationLang = ['ko', 'en', 'vi'].includes(entryLang) ? entryLang : 'ko';
+  const currentFile = location.pathname.split('/').pop();
+  const position = lessonOrder.findIndex(lesson => lesson.id + '.html' === currentFile);
   const contents = document.querySelector('.book-index-link');
-  if(contents){const lang=['ko','en','vi'].includes(entryLang)?entryLang:'ko';contents.href='../index.html?lang='+lang;contents.querySelectorAll('[data-label]').forEach(e=>e.hidden=e.dataset.label!==lang);}
+  if (contents) {
+    const params = new URLSearchParams({lang: navigationLang});
+    if (position !== -1) params.set('group', lessonOrder[position].group);
+    contents.href = '../index.html?' + params;
+    contents.querySelectorAll('[data-label]').forEach(label => { label.hidden = label.dataset.label !== navigationLang; });
+  }
+
+  function addLessonNavigation() {
+    const main = document.querySelector('main.wrap');
+    if (!main || position < 0 || main.querySelector('.kss-lesson-nav')) return;
+    const labels = {
+      ko: {nav: '레슨 이동', prev: '이전', next: '다음'},
+      en: {nav: 'Lesson navigation', prev: 'Previous', next: 'Next'},
+      vi: {nav: 'Chuyển bài học', prev: 'Bài trước', next: 'Bài tiếp theo'}
+    }[navigationLang];
+    const nav = document.createElement('nav');
+    nav.className = 'kss-lesson-nav';
+    nav.lang = navigationLang;
+    nav.setAttribute('aria-label', labels.nav);
+
+    function addLink(lesson, direction) {
+      if (!lesson) return;
+      const link = document.createElement('a');
+      link.rel = direction;
+      link.href = './' + lesson.id + '.html?lang=' + navigationLang;
+      const arrow = document.createElement('span');
+      arrow.setAttribute('aria-hidden', 'true');
+      arrow.textContent = direction === 'prev' ? '←' : '→';
+      const text = labels[direction] + ' · ' + lesson.id;
+      if (direction === 'prev') link.append(arrow, text);
+      else link.append(text, arrow);
+      nav.append(link);
+    }
+
+    addLink(lessonOrder[position - 1], 'prev');
+    addLink(lessonOrder[position + 1], 'next');
+    const style = document.createElement('style');
+    style.textContent = `
+      .kss-lesson-nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-block:24px 0}
+      .kss-lesson-nav a{display:inline-flex;align-items:center;justify-content:center;gap:.55em;box-sizing:border-box;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);font-size:.875rem;font-weight:700;text-decoration:none}
+      .kss-lesson-nav a[rel="next"]{margin-inline-start:auto}
+      .kss-lesson-nav a:hover{background:var(--accent-soft)}
+      .kss-lesson-nav a:focus-visible{outline:2px solid var(--accent-ink, currentColor);outline-offset:2px}
+      @media print{.kss-lesson-nav{display:none}}
+    `;
+    document.head.append(style);
+    const footer = main.querySelector(':scope > .foot');
+    main.insertBefore(nav, footer);
+  }
+  addLessonNavigation();
 
   function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
 
