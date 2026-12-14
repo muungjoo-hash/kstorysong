@@ -22,7 +22,11 @@
   const contents = document.querySelector('.book-index-link');
   if (contents) {
     const params = new URLSearchParams({lang: navigationLang});
-    if (position !== -1) params.set('group', lessonOrder[position].group);
+    if (position !== -1) {
+      const {id, group} = lessonOrder[position];
+      params.set('group', group);
+      if (group === 'B') params.set('unit', id.split('-')[0]);
+    }
     contents.href = '../index.html?' + params;
     contents.querySelectorAll('[data-label]').forEach(label => { label.hidden = label.dataset.label !== navigationLang; });
   }
@@ -70,6 +74,9 @@
     main.insertBefore(nav, footer);
   }
   addLessonNavigation();
+  const bilingualStyle = document.createElement('style');
+  bilingualStyle.textContent = "@media screen and (min-width: 720px){body.show-en:not(.show-vi) .line>div:has(>.ko):has(>.tr-en),body.show-vi:not(.show-en) .line>div:has(>.ko):has(>.tr-vi){display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);column-gap:clamp(12px,2vw,24px);align-items:baseline}body.show-en:not(.show-vi) .line>div>.tr-en,body.show-vi:not(.show-en) .line>div>.tr-vi{grid-column:2;grid-row:1;margin:0;padding-inline-start:12px;border-inline-start:1px solid var(--line);overflow-wrap:anywhere}body .line>div>.pron{grid-column:1;grid-row:2}}";
+  document.head.append(bilingualStyle);
 
   function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
 
