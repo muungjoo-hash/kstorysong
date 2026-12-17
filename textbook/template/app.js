@@ -31,6 +31,17 @@
     contents.querySelectorAll('[data-label]').forEach(label => { label.hidden = label.dataset.label !== navigationLang; });
   }
 
+  (function linkBrand() {
+    const brand = document.querySelector('.topbar .brand');
+    if (!brand || brand.closest('a')) return;
+    const a = document.createElement('a');
+    a.href = '/';
+    a.title = 'K Story Song';
+    a.style.cssText = 'color:inherit;text-decoration:none';
+    brand.parentNode.insertBefore(a, brand);
+    a.appendChild(brand);
+  })();
+
   function addLessonNavigation() {
     const main = document.querySelector('main.wrap');
     if (!main || position < 0 || main.querySelector('.kss-lesson-nav')) return;
@@ -58,13 +69,23 @@
       nav.append(link);
     }
 
-    addLink(lessonOrder[position - 1], 'prev');
-    addLink(lessonOrder[position + 1], 'next');
+    function addSpacer() { nav.append(document.createElement('span')); }
+    if (lessonOrder[position - 1]) addLink(lessonOrder[position - 1], 'prev'); else addSpacer();
+    const listLink = document.createElement('a');
+    listLink.className = 'kss-nav-toc';
+    const tocParams = new URLSearchParams({lang: navigationLang});
+    const cur = lessonOrder[position];
+    tocParams.set('group', cur.group);
+    if (cur.group === 'B') tocParams.set('unit', cur.id.split('-')[0]);
+    listLink.href = '../index.html?' + tocParams;
+    listLink.textContent = {ko: '☰ 목록', en: '☰ Contents', vi: '☰ Mục lục'}[navigationLang];
+    nav.append(listLink);
+    if (lessonOrder[position + 1]) addLink(lessonOrder[position + 1], 'next'); else addSpacer();
     const style = document.createElement('style');
     style.textContent = `
-      .kss-lesson-nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-block:24px 0}
+      .kss-lesson-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-block:24px 0}
       .kss-lesson-nav a{display:inline-flex;align-items:center;justify-content:center;gap:.55em;box-sizing:border-box;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);font-size:.875rem;font-weight:700;text-decoration:none}
-      .kss-lesson-nav a[rel="next"]{margin-inline-start:auto}
+      .kss-nav-toc{background:#7FC7C7!important;color:#123638!important;border-color:#7FC7C7!important}
       .kss-lesson-nav a:hover{background:var(--accent-soft)}
       .kss-lesson-nav a:focus-visible{outline:2px solid var(--accent-ink, currentColor);outline-offset:2px}
       @media print{.kss-lesson-nav{display:none}}
