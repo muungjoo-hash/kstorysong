@@ -80,3 +80,7 @@ background:linear-gradient(90deg,rgba(14,22,16,.88) 0%,rgba(14,22,16,.55) 38%,rg
 .ghint .ytbtn{background:#ff0033;color:#fff;border:0}.ghint .ytbtn:hover{background:#d4002b}
 
 .rtools .tab.on{background:#f59e0b;color:#fff;border-color:transparent}
+/* reading novel: chat quotes, titles, tables */
+.rchat blockquote{margin:0 0 1.2em;padding:.15em 0 .15em 16px;border-left:3px solid var(--line);color:var(--mut)}.rchat blockquote p{margin:0 0 .6em}.rchat blockquote p:last-child{margin:0}
+.rchat code{font-family:system-ui,sans-serif;font-size:.86em;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:2px 8px;overflow-wrap:anywhere;-webkit-box-decoration-break:clone;box-decoration-break:clone}.rchat .rcode{margin:0 0 .7em}
+.rtable{overflow-x:auto;margin:0 0 1.2em}.rtable table{border-collapse:collapse;width:100%;font-family:system-ui,sans-serif;font-size:.82em;line-height:1.5}.rtable th,.rtable td{border:1px solid var(--line);padding:7px 10px;text-align:left}.rtable th{background:var(--card)}
