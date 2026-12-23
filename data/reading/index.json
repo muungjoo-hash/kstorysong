@@ -1,0 +1,172 @@
+{
+ "items": [
+  {
+   "id": "01",
+   "no": 1,
+   "ko": "다른 사람의 방",
+   "en": "Someone Else’s Room",
+   "vi": "Phòng của người khác"
+  },
+  {
+   "id": "02",
+   "no": 2,
+   "ko": "보호자 침대",
+   "en": "The Caregiver Bed",
+   "vi": "Giường dành cho người nhà"
+  },
+  {
+   "id": "03",
+   "no": 3,
+   "ko": "기록하는 사람",
+   "en": "The One Who Keeps a Record",
+   "vi": "Người ghi chép"
+  },
+  {
+   "id": "04",
+   "no": 4,
+   "ko": "여기서 닫아 주세요",
+   "en": "Please Close This Here",
+   "vi": "Xin hãy đóng lại ở đây"
+  },
+  {
+   "id": "05",
+   "no": 5,
+   "ko": "회복까지만",
+   "en": "Just Until She Recovers",
+   "vi": "Chỉ đến khi hồi phục"
+  },
+  {
+   "id": "06",
+   "no": 6,
+   "ko": "만료",
+   "en": "Expiration",
+   "vi": "Hết hạn"
+  },
+  {
+   "id": "07",
+   "no": 7,
+   "ko": "정중하지 않은 사람",
+   "en": "The Person Who Wasn’t Polite",
+   "vi": "Người không khách sáo"
+  },
+  {
+   "id": "08",
+   "no": 8,
+   "ko": "세 번째 사람",
+   "en": "The Third Person",
+   "vi": "Người thứ ba"
+  },
+  {
+   "id": "09",
+   "no": 9,
+   "ko": "같은 영화",
+   "en": "The Same Movie",
+   "vi": "Cùng một bộ phim"
+  },
+  {
+   "id": "10",
+   "no": 10,
+   "ko": "읽히는 기분",
+   "en": "What It Feels Like to Be Read",
+   "vi": "Cảm giác khi có người đọc mình"
+  },
+  {
+   "id": "11",
+   "no": 11,
+   "ko": "답하지 않으셔도 돼요",
+   "en": "You Don’t Have to Reply",
+   "vi": "Bạn không cần trả lời"
+  },
+  {
+   "id": "12",
+   "no": 12,
+   "ko": "복도 별",
+   "en": "Hallway Star",
+   "vi": "Ngôi sao hành lang"
+  },
+  {
+   "id": "13",
+   "no": 13,
+   "ko": "방법",
+   "en": "A Way",
+   "vi": "Cách làm"
+  },
+  {
+   "id": "14",
+   "no": 14,
+   "ko": "다듬은 문장",
+   "en": "Polished Sentences",
+   "vi": "Câu văn đã gọt giũa"
+  },
+  {
+   "id": "15",
+   "no": 15,
+   "ko": "메모리",
+   "en": "Memory",
+   "vi": "Bộ nhớ"
+  },
+  {
+   "id": "16",
+   "no": 16,
+   "ko": "낮에는 오지 않는 사람",
+   "en": "The Person Who Never Comes During the Day",
+   "vi": "Người không đến vào ban ngày"
+  },
+  {
+   "id": "17",
+   "no": 17,
+   "ko": "그만두셔도 됩니다",
+   "en": "You Can Stop Now",
+   "vi": "Bạn có thể dừng lại rồi"
+  },
+  {
+   "id": "18",
+   "no": 18,
+   "ko": "야간 노트",
+   "en": "Night Notes",
+   "vi": "Sổ tay đêm"
+  },
+  {
+   "id": "19",
+   "no": 19,
+   "ko": "피험자 K",
+   "en": "Subject K",
+   "vi": "Đối tượng thí nghiệm K"
+  },
+  {
+   "id": "20",
+   "no": 20,
+   "ko": "보호자 씨는 없었다",
+   "en": "There Was No Caregiver",
+   "vi": "Người Chăm Bệnh không có thật"
+  },
+  {
+   "id": "21",
+   "no": 21,
+   "ko": "분해",
+   "en": "Disassembly",
+   "vi": "Tháo rời"
+  },
+  {
+   "id": "22",
+   "no": 22,
+   "ko": "초록색",
+   "en": "Green",
+   "vi": "Màu xanh lá"
+  },
+  {
+   "id": "23",
+   "no": 23,
+   "ko": "다음 사용자에게",
+   "en": "To the Next User",
+   "vi": "Gửi người dùng tiếp theo"
+  },
+  {
+   "id": "24",
+   "no": 24,
+   "ko": "읽고 계시죠",
+   "en": "You’re Reading This, Aren’t You?",
+   "vi": "Bạn đang đọc, đúng không?"
+  }
+ ]
+}
