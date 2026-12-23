@@ -95,13 +95,13 @@
    "kind": "episodes",
    "title": {
     "ko": "읽고 계시죠",
-    "en": "읽고 계시죠",
-    "vn": "읽고 계시죠"
+    "en": "You’re Reading This, Aren’t You?",
+    "vn": "Bạn đang đọc, đúng không?"
    },
    "desc": {
-    "ko": "다음 브런치 소설",
-    "en": "The next novel on Brunch",
-    "vn": "Tiểu thuyết tiếp theo trên Brunch"
+    "ko": "공유 계정에서 시작되는 24화 소설. 한국어는 브런치에서, 베트남어·영어는 여기서 읽어요.",
+    "en": "A 24-chapter novel that begins in a shared account. Read Korean on Brunch, Vietnamese and English here.",
+    "vn": "Tiểu thuyết 24 chương bắt đầu từ một tài khoản dùng chung. Bản tiếng Hàn trên Brunch, tiếng Việt và tiếng Anh đọc tại đây."
    }
   }
  ],
